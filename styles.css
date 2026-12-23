@@ -1,0 +1,45 @@
+/* The Quan C. Randall Foundation for Hope & Healing
+   Colors: Hope Purple #6B2D8C · Healing Teal #0E9A93 · Deep Teal #087F79
+           Night Plum #2A1238 · Sunrise Gold #D9A82E · Soft Lavender #F6EFFA
+   Fonts: DM Serif Display (headings) · Figtree (body) */
+
+* { box-sizing: border-box; min-width: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 20px; }
+body { margin: 0; font-family: Figtree, system-ui, -apple-system, sans-serif; color: #22182B; background: #fff; overflow-x: clip; }
+img { max-width: 100%; }
+h1, h2, h3, p { margin: 0; }
+a { color: #6B2D8C; }
+a:hover { color: #087F79; }
+a:focus-visible, button:focus-visible { outline: 3px solid #D9A82E; outline-offset: 3px; }
+
+.skip { position: absolute; left: -9999px; top: 8px; background: #fff; color: #2A1238; padding: 10px 16px; border-radius: 8px; font-weight: 700; z-index: 10; }
+.skip:focus { left: 8px; }
+
+.menu-btn { display: none; background: none; border: 0; padding: 9px; border-radius: 10px; cursor: pointer; min-width: 44px; min-height: 44px; }
+
+@media (max-width: 760px) {
+  .menu-btn { display: block; }
+  header > div { position: relative; flex-wrap: nowrap !important; }
+  .nav { display: none !important; position: absolute; left: 0; right: 0; top: 100%; background: #fff; flex-direction: column; align-items: stretch !important; gap: 0 !important; padding: 8px 24px 18px; border-bottom: 1px solid #EEE6F3; box-shadow: 0 14px 24px rgba(42,18,56,.12); z-index: 5; }
+  .nav.open { display: flex !important; }
+  .nav a { padding: 14px 0; border-bottom: 1px solid #F3EDF7; }
+  .nav a:last-child { border: 0; margin-top: 10px; text-align: center; padding: 14px 20px; }
+  .hero h1 { font-size: 46px !important; }
+  .hero > div { padding-top: 64px !important; }
+  #story img + img { right: 0 !important; }
+  h2 { font-size: 34px !important; }
+  .hero-shade { background: linear-gradient(180deg, rgba(42,18,56,.66) 0%, rgba(42,18,56,.38) 60%, rgba(42,18,56,.1) 100%) !important; }
+  .hero > img { object-position: 64% 50% !important; }
+  /* support pathways: compact rows instead of tall tiles */
+  #support > div { padding: 26px 18px 20px !important; }
+  #support h2 { font-size: 24px !important; line-height: 1.25; }
+  #support a { flex-direction: row !important; text-align: left !important; padding: 14px 16px !important; gap: 14px !important; font-size: 16px !important; }
+  #support a svg { width: 34px; height: 34px; flex: none; }
+  #support > div > div { gap: 10px !important; margin-top: 18px !important; }
+  #book { margin-top: 40px !important; padding: 14px 16px !important; }
+  #book img { width: 52px !important; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
